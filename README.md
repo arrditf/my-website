@@ -2,9 +2,9 @@
 
 I’m Ardit, the creator behind Nexa Feed. This portfolio brings together my short animations and the tools I use to make them.
 
-- **Nexa Feed** — 3D explainers about how the world works.
-- **Nexvion** — 2D stickman stories about money, mindset, and entrepreneurship.
-- **Nexa Mind** — 2D animations about psychology, emotions, and mental health.
+- **Nexa Feed** — 3D explainers about how the world works. ( Instagram: @_.nexafeed )
+- **Nexvion** — 2D stickman stories about money, mindset, and entrepreneurship. ( Instagram: @_.nexvion )
+- **Nexa Mind** — 2D animations about psychology, emotions, and mental health. ( Instagram:@_.nexamind )
 
 ## Open the site locally
 
